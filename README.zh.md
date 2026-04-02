@@ -116,3 +116,10 @@ src/
   main.rs           # 二进制入口
   notification.rs   # Windows Toast 通知发送
 ```
+
+## 许可证
+
+本项目采用双许可证，你可以任选其一使用：
+
+- MIT License
+- Apache License, Version 2.0

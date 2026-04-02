@@ -118,3 +118,10 @@ src/
   main.rs           # Binary entry point
   notification.rs   # Windows Toast notification sending
 ```
+
+## License
+
+Licensed under either of the following, at your option:
+
+- MIT License
+- Apache License, Version 2.0

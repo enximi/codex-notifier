@@ -3,6 +3,12 @@ name = "codex-notifier"
 version = "0.1.0"
 edition = "2024"
 description = "A small Windows notifier for Codex events and manual messages."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/enximi/codex-notifier"
+homepage = "https://github.com/enximi/codex-notifier"
+keywords = ["codex", "notification", "windows", "toast"]
+categories = ["command-line-utilities"]
 
 [dependencies]
 clap = { version = "4.5", features = ["derive"] }
